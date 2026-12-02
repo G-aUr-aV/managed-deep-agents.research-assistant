@@ -1,6 +1,6 @@
 # research-assistant
 
-A research assistant [Managed Deep Agent](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview) built with `[managed-deepagents](https://github.com/langchain-ai/managed-deepagents)` `0.7.3`.
+A research assistant [Managed Deep Agent](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview) built with [managed-deepagents](https://github.com/langchain-ai/managed-deepagents) 0.7.3.
 
 It searches the web with Tavily, reads the pages it finds, searches scholarly papers through OpenAlex, answers with citations, and keeps shared durable notes. Routing that must not be optional is enforced in middleware rather than left to the prompt — see [Enforced routing](#enforced-routing). It runs a DeepInfra chat model through the OpenAI-compatible API. Managed Deep Agents is in public beta and currently runs on **US LangSmith Cloud** only.
 
@@ -9,7 +9,7 @@ The agent id and default deployment name is `research-assistant-preview` (`defin
 ## Prerequisites
 
 - Python **3.12.3** (pinned in `pyproject.toml`)
-- `[uv](https://docs.astral.sh/uv/)` on `PATH`
+- [uv](https://docs.astral.sh/uv/) on `PATH`
 - A LangSmith workspace with Managed Deep Agents access
 - API keys listed in [Environment](#environment)
 
@@ -49,10 +49,19 @@ research-assistant/
 
 ```bash
 cp .env.example .env   # then fill in real keys
-uv sync
+uv sync --locked
 ```
 
 
+
+## Tests
+
+Run the offline skill-routing tests without service credentials.
+
+```bash
+uv sync --locked
+uv run --locked python -m unittest discover -s tests
+```
 
 ## Develop
 
