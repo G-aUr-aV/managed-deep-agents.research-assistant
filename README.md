@@ -10,7 +10,7 @@ The agent id and default deployment name is `research-assistant-preview` (`defin
 
 ## Prerequisites
 
-- Python **3.12.3** (pinned in `pyproject.toml`)
+- Python 3.12.3 or a newer 3.12 patch release. The local default is pinned in `.python-version`.
 - [uv](https://docs.astral.sh/uv/) on `PATH`
 - A LangSmith workspace with Managed Deep Agents access
 - API keys listed in [Environment](#environment)
