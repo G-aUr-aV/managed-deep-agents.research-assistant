@@ -1,5 +1,7 @@
 # research-assistant
 
+[![CI](https://github.com/G-aUr-aV/managed-deep-agents.research-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/G-aUr-aV/managed-deep-agents.research-assistant/actions/workflows/ci.yml)
+
 A research assistant [Managed Deep Agent](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview) built with [managed-deepagents](https://github.com/langchain-ai/managed-deepagents) 0.7.3.
 
 It searches the web with Tavily, reads the pages it finds, searches scholarly papers through OpenAlex, answers with citations, and keeps shared durable notes. Routing that must not be optional is enforced in middleware rather than left to the prompt — see [Enforced routing](#enforced-routing). It runs a DeepInfra chat model through the OpenAI-compatible API. Managed Deep Agents is in public beta and currently runs on **US LangSmith Cloud** only.
